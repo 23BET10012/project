@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Personal Task or Expense Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Personal Task or Expense Tracker</h1>
+        <form id="item-form">
+            <input type="text" id="item-title" placeholder="Task or Expense Title" required />
+            <input type="number" id="item-amount" placeholder="Amount (optional for task)" min="0" />
+            <input type="date" id="item-date" required />
+            <select id="item-category" required>
+                <option value="">Select Category</option>
+                <option value="task">Task</option>
+                <option value="food">Food</option>
+                <option value="travel">Travel</option>
+                <option value="shopping">Shopping</option>
+                <option value="others">Others</option>
+            </select>
+            <button type="submit">Add</button>
+        </form>
+
+        <div class="filters">
+            <select id="filter-category">
+                <option value="all">All Categories</option>
+                <option value="task">Task</option>
+                <option value="food">Food</option>
+                <option value="travel">Travel</option>
+                <option value="shopping">Shopping</option>
+                <option value="others">Others</option>
+            </select>
+            <input type="date" id="filter-date" />
+            <button id="filter-btn">Filter</button>
+            <button id="clear-filter-btn">Clear Filter</button>
+        </div>
+
+        <ul id="item-list"></ul>
+
+        <canvas id="chart" width="400" height="200"></canvas>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
